@@ -47,7 +47,7 @@ Performance varies significantly across market sentiment regimes:
 
 This indicates that trader performance is regime-dependent and varies by activity level.
 
-![PnL by Sentiment](output/pnl_by_sentiment.png)
+![PnL by Sentiment](./output/pnl_by_sentiment.png)
 
 ## 2. Behavioral Changes Across Sentiment
 
